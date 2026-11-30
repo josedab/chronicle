@@ -136,5 +136,8 @@ decompressBitPacking = compression.DecompressBitPacking
 decompressFloatXOR   = compression.DecompressFloatXOR
 )
 
-// bitsRequired re-exported for internal use.
-var bitsRequired = compression.BitsRequired
+ // BitsRequired returns the number of bits required to represent n.
+ // It mirrors the internal compression.BitsRequired function.
+func BitsRequired(n uint64) int {
+    return compression.BitsRequired(n)
+}
